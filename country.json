@@ -1,0 +1,630 @@
+{
+  "name": "Venezuela",
+  "slug": "venezuela",
+  "iso2": "VE",
+  "accent": "#FFCC00",
+  "capital": "Caracas",
+  "officialName": "Bolivarian Republic of Venezuela",
+  "tagline": "Caracas executive under interim president Delcy Rodríguez",
+  "population": "≈31 million",
+  "departmentsOnline": 10,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Records Delcy Rodríguez as interim president",
+    "Uses the ministries of popular power",
+    "Routes by state and municipality"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "interior",
+    "foreign",
+    "defence"
+  ],
+  "nationalFocus": "Public hospitals, school programmes, and the Caracas ministries of popular power.",
+  "geo": {
+    "levels": [
+      "State",
+      "Municipality",
+      "Parish"
+    ],
+    "regions": [
+      {
+        "name": "Capital District",
+        "districts": [
+          {
+            "name": "Libertador",
+            "areas": [
+              "Catedral",
+              "San Juan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Miranda",
+        "districts": [
+          {
+            "name": "Sucre",
+            "areas": [
+              "Petare"
+            ]
+          },
+          {
+            "name": "Baruta",
+            "areas": [
+              "Baruta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Carabobo",
+        "districts": [
+          {
+            "name": "Valencia",
+            "areas": [
+              "Valencia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zulia",
+        "districts": [
+          {
+            "name": "Maracaibo",
+            "areas": [
+              "Maracaibo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lara",
+        "districts": [
+          {
+            "name": "Iribarren",
+            "areas": [
+              "Barquisimeto"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bolívar",
+        "districts": [
+          {
+            "name": "Heres",
+            "areas": [
+              "Ciudad Bolívar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Táchira",
+        "districts": [
+          {
+            "name": "San Cristóbal",
+            "areas": [
+              "San Cristóbal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Anzoátegui",
+        "districts": [
+          {
+            "name": "Simón Bolívar",
+            "areas": [
+              "Barcelona"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal presidential republic. The president is head of state and government. An interim presidency is in place after the capture of Nicolás Maduro.",
+  "executive": "Checked 2 December 2026: Delcy Rodríguez is interim president of Venezuela, the first woman to perform the duties of the presidency, following the capture of Nicolás Maduro. She had been vice president since 2018.",
+  "repoDescription": "Citizen desk for Venezuela following the Caracas executive under interim president Delcy Rodríguez, including health, education and petroleum ministries. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.mppe.gob.ve/",
+    "https://www.mpps.gob.ve/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Popular Power for Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs public hospitals and the public-health programmes of the executive in Caracas.",
+      "services": [
+        {
+          "name": "Public hospital referral",
+          "description": "Public hospital referral is handled by Ministry of Popular Power for Health for a resident of Venezuela."
+        },
+        {
+          "name": "Barrio Adentro clinic",
+          "description": "Barrio Adentro clinic is handled by Ministry of Popular Power for Health for a resident of Venezuela."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Popular Power for Health for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Public hospital referral does not show the applicant in Venezuela",
+        "Barrio Adentro clinic was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Health record"
+      ],
+      "documentTips": [
+        "Start Public hospital referral only after the identity document matches the spelling held by Ministry of Popular Power for Health.",
+        "Keep the receipt for Barrio Adentro clinic; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public hospital referral",
+          "steps": [
+            {
+              "title": "Confirm Public hospital referral",
+              "body": "Check that Ministry of Popular Power for Health is the body that accepts Public hospital referral for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Public hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Public hospital referral and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Popular Power for Education",
+      "icon": "GraduationCap",
+      "description": "Education covers basic and secondary schools and the school feeding programme. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "School enrolment file",
+          "description": "School enrolment file is handled by Ministry of Popular Power for Education for a resident of Venezuela."
+        },
+        {
+          "name": "School feeding programme",
+          "description": "School feeding programme is handled by Ministry of Popular Power for Education for a resident of Venezuela."
+        },
+        {
+          "name": "Certificate extract",
+          "description": "Certificate extract is handled by Ministry of Popular Power for Education for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "School enrolment file does not show the applicant in Venezuela",
+        "School feeding programme was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Education record"
+      ],
+      "documentTips": [
+        "Start School enrolment file only after the identity document matches the spelling held by Ministry of Popular Power for Education.",
+        "Keep the receipt for School feeding programme; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment file",
+          "steps": [
+            {
+              "title": "Confirm School enrolment file",
+              "body": "Check that Ministry of Popular Power for Education is the body that accepts School enrolment file for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for School enrolment file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit School enrolment file and save the reference number. Use it if you later ask about Certificate extract."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Popular Power for Economy and Finance",
+      "icon": "Banknote",
+      "description": "Economy and finance cover the budget, tax and customs of the executive. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Tax registration",
+          "description": "Tax registration is handled by Ministry of Popular Power for Economy and Finance for a resident of Venezuela."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Popular Power for Economy and Finance for a resident of Venezuela."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Popular Power for Economy and Finance for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Tax registration does not show the applicant in Venezuela",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Economy and Finance record"
+      ],
+      "documentTips": [
+        "Start Tax registration only after the identity document matches the spelling held by Ministry of Popular Power for Economy and Finance.",
+        "Keep the receipt for Customs declaration; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax registration",
+          "steps": [
+            {
+              "title": "Confirm Tax registration",
+              "body": "Check that Ministry of Popular Power for Economy and Finance is the body that accepts Tax registration for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax registration and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Popular Power for Interior Relations",
+      "icon": "Shield",
+      "description": "Interior relations cover the police, identification and civil registry. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Identity card is handled by Ministry of Popular Power for Interior Relations for a resident of Venezuela."
+        },
+        {
+          "name": "Civil registry extract",
+          "description": "Civil registry extract is handled by Ministry of Popular Power for Interior Relations for a resident of Venezuela."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Popular Power for Interior Relations for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Identity card does not show the applicant in Venezuela",
+        "Civil registry extract was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Interior Relations record"
+      ],
+      "documentTips": [
+        "Start Identity card only after the identity document matches the spelling held by Ministry of Popular Power for Interior Relations.",
+        "Keep the receipt for Civil registry extract; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Identity card",
+          "steps": [
+            {
+              "title": "Confirm Identity card",
+              "body": "Check that Ministry of Popular Power for Interior Relations is the body that accepts Identity card for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Identity card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Identity card and save the reference number. Use it if you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Popular Power for Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Popular Power for Foreign Affairs for a resident of Venezuela."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Popular Power for Foreign Affairs for a resident of Venezuela."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Popular Power for Foreign Affairs for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Venezuela",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Popular Power for Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Popular Power for Foreign Affairs is the body that accepts Consular assistance for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Popular Power for Defence",
+      "icon": "Shield",
+      "description": "Defence directs the Bolivarian National Armed Forces. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Service record",
+          "description": "Service record is handled by Ministry of Popular Power for Defence for a resident of Venezuela."
+        },
+        {
+          "name": "Recruitment enquiry",
+          "description": "Recruitment enquiry is handled by Ministry of Popular Power for Defence for a resident of Venezuela."
+        },
+        {
+          "name": "Military identification",
+          "description": "Military identification is handled by Ministry of Popular Power for Defence for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Service record does not show the applicant in Venezuela",
+        "Recruitment enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Defence record"
+      ],
+      "documentTips": [
+        "Start Service record only after the identity document matches the spelling held by Ministry of Popular Power for Defence.",
+        "Keep the receipt for Recruitment enquiry; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Service record",
+          "steps": [
+            {
+              "title": "Confirm Service record",
+              "body": "Check that Ministry of Popular Power for Defence is the body that accepts Service record for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Service record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Service record and save the reference number. Use it if you later ask about Military identification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Popular Power for Agriculture",
+      "icon": "Wheat",
+      "description": "Agriculture covers farm programmes and animal health. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Farm support",
+          "description": "Farm support is handled by Ministry of Popular Power for Agriculture for a resident of Venezuela."
+        },
+        {
+          "name": "Animal-health certificate",
+          "description": "Animal-health certificate is handled by Ministry of Popular Power for Agriculture for a resident of Venezuela."
+        },
+        {
+          "name": "Seed programme",
+          "description": "Seed programme is handled by Ministry of Popular Power for Agriculture for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Farm support does not show the applicant in Venezuela",
+        "Animal-health certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Agriculture record"
+      ],
+      "documentTips": [
+        "Start Farm support only after the identity document matches the spelling held by Ministry of Popular Power for Agriculture.",
+        "Keep the receipt for Animal-health certificate; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farm support",
+          "steps": [
+            {
+              "title": "Confirm Farm support",
+              "body": "Check that Ministry of Popular Power for Agriculture is the body that accepts Farm support for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Farm support. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Farm support and save the reference number. Use it if you later ask about Seed programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "petroleum",
+      "name": "Ministry of Popular Power for Petroleum",
+      "icon": "Factory",
+      "description": "Petroleum covers the oil sector and the relationship with the state oil company.",
+      "services": [
+        {
+          "name": "Petroleum contract query",
+          "description": "Petroleum contract query is handled by Ministry of Popular Power for Petroleum for a resident of Venezuela."
+        },
+        {
+          "name": "Fuel distribution notice",
+          "description": "Fuel distribution notice is handled by Ministry of Popular Power for Petroleum for a resident of Venezuela."
+        },
+        {
+          "name": "Community fund query",
+          "description": "Community fund query is handled by Ministry of Popular Power for Petroleum for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Petroleum contract query does not show the applicant in Venezuela",
+        "Fuel distribution notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Petroleum record"
+      ],
+      "documentTips": [
+        "Start Petroleum contract query only after the identity document matches the spelling held by Ministry of Popular Power for Petroleum.",
+        "Keep the receipt for Fuel distribution notice; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Petroleum contract query",
+          "steps": [
+            {
+              "title": "Confirm Petroleum contract query",
+              "body": "Check that Ministry of Popular Power for Petroleum is the body that accepts Petroleum contract query for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Petroleum contract query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Petroleum contract query and save the reference number. Use it if you later ask about Community fund query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Popular Power for Transport",
+      "icon": "Bus",
+      "description": "Transport covers roads, ports and the licensing of vehicles. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Vehicle licence file",
+          "description": "Vehicle licence file is handled by Ministry of Popular Power for Transport for a resident of Venezuela."
+        },
+        {
+          "name": "Port clearance",
+          "description": "Port clearance is handled by Ministry of Popular Power for Transport for a resident of Venezuela."
+        },
+        {
+          "name": "Road works notice",
+          "description": "Road works notice is handled by Ministry of Popular Power for Transport for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Vehicle licence file does not show the applicant in Venezuela",
+        "Port clearance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Transport record"
+      ],
+      "documentTips": [
+        "Start Vehicle licence file only after the identity document matches the spelling held by Ministry of Popular Power for Transport.",
+        "Keep the receipt for Port clearance; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Vehicle licence file",
+          "steps": [
+            {
+              "title": "Confirm Vehicle licence file",
+              "body": "Check that Ministry of Popular Power for Transport is the body that accepts Vehicle licence file for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Vehicle licence file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Vehicle licence file and save the reference number. Use it if you later ask about Road works notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Ministry of Popular Power for Communes and Social Movements",
+      "icon": "Users",
+      "description": "Communes and social movements cover the communal councils and social programmes.",
+      "services": [
+        {
+          "name": "Communal council registration",
+          "description": "Communal council registration is handled by Ministry of Popular Power for Communes and Social Movements for a resident of Venezuela."
+        },
+        {
+          "name": "Social mission query",
+          "description": "Social mission query is handled by Ministry of Popular Power for Communes and Social Movements for a resident of Venezuela."
+        },
+        {
+          "name": "Community project file",
+          "description": "Community project file is handled by Ministry of Popular Power for Communes and Social Movements for a resident of Venezuela."
+        }
+      ],
+      "commonIssues": [
+        "Communal council registration does not show the applicant in Venezuela",
+        "Social mission query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Popular Power for Communes and Social Movements record"
+      ],
+      "documentTips": [
+        "Start Communal council registration only after the identity document matches the spelling held by Ministry of Popular Power for Communes and Social Movements.",
+        "Keep the receipt for Social mission query; local counters in Venezuela ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Communal council registration",
+          "steps": [
+            {
+              "title": "Confirm Communal council registration",
+              "body": "Check that Ministry of Popular Power for Communes and Social Movements is the body that accepts Communal council registration for a resident of Venezuela, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Communal council registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Communal council registration and save the reference number. Use it if you later ask about Community project file."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
